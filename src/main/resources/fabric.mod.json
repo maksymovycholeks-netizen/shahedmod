@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "shahedmod",
+  "version": "0.3.0",
+  "name": "Shahed Mod",
+  "description": "Launch ramps, tablet-controlled simple and jet drones with camera and coordinates for Minecraft 1.21.11 Fabric.",
+  "authors": ["OpenAI", "Claude"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.shahed.ShahedMod"],
+    "client": ["com.example.shahed.client.ShahedClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

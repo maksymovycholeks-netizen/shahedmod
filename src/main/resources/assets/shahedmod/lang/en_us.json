@@ -1,0 +1,7 @@
+{
+ "item.shahedmod.shahed_tablet": "Tactical Tablet",
+ "item.shahedmod.propeller_shahed": "Kamikaze Drone",
+ "item.shahedmod.jet_shahed": "Jet Drone",
+ "block.shahedmod.launcher_standard": "Launcher (simple drone)",
+ "block.shahedmod.launcher_jet": "Launcher (jet drone)"
+}

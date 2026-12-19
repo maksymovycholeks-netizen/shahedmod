@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "shahedmod:jet_shahed",
+     "conditions": [
+      {
+       "condition": "minecraft:block_state_property",
+       "block": "shahedmod:launcher_jet",
+       "properties": {
+        "loaded": "true"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

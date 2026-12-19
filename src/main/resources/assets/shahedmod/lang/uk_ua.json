@@ -1,0 +1,7 @@
+{
+ "item.shahedmod.shahed_tablet": "Тактичний планшет",
+ "item.shahedmod.propeller_shahed": "Дрон-камікадзе",
+ "item.shahedmod.jet_shahed": "Реактивний дрон",
+ "block.shahedmod.launcher_standard": "Пускова установка (простий дрон)",
+ "block.shahedmod.launcher_jet": "Пускова установка (реактивний дрон)"
+}
